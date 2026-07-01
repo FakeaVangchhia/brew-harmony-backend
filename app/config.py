@@ -15,7 +15,10 @@ class Settings(BaseSettings):
 
     database_url: str = "sqlite:///./cafe_aizawl.db"
 
-    cors_origins: str = "http://localhost:5173,http://localhost:3000,http://127.0.0.1:5173"
+    cors_origins: str = (
+        "http://localhost:5173,http://localhost:3000,http://127.0.0.1:5173,"
+        "http://localhost:8080,http://localhost:8081,http://localhost:8082"
+    )
 
     admin_api_key: str = ""
 
